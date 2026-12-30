@@ -1,0 +1,1 @@
+InstancePort adapts the supplied SNMigrate source and desktop assets credited in the original project to Sriyansh-00/TableBridge at d3668f1. The original attribution is retained here. Bundled third-party components remain subject to their licenses. Review redistribution terms before distribution.

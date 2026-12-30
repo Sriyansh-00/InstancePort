@@ -1,0 +1,43 @@
+{
+  "folders": [
+    {
+      "name": "InstancePort Python",
+      "path": "Source"
+    }
+  ],
+  "settings": {
+    "python.analysis.extraPaths": [
+      "./src"
+    ],
+    "files.exclude": {
+      "**/__pycache__": true
+    }
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "Open studio",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder}/launcher.py",
+        "cwd": "${workspaceFolder}",
+        "args": [
+          "--studio"
+        ],
+        "console": "integratedTerminal"
+      },
+      {
+        "name": "Open connections",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "${workspaceFolder}/launcher.py",
+        "cwd": "${workspaceFolder}",
+        "args": [
+          "--connections"
+        ],
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}

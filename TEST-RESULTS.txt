@@ -1,0 +1,5 @@
+InstancePort 0.11.0 Windows x64 | Offline tests
+132 tests passed. Simulated custom student transfer, missing course reference,
+schema drift, duplicate prevention, table search, script and log read checks.
+Ruff and JavaScript syntax checks passed. Qt tested offscreen in isolated
+single-process mode. Live ServiceNow instances and writes were not tested.
